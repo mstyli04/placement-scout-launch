@@ -4,17 +4,17 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "london",
     "regionLabel": "London",
-    "count": 15728,
+    "count": 15730,
     "medianAgeYears": 4.3,
-    "websiteCount": 1658,
-    "careersCount": 502,
-    "careersSharePct": 30.3,
+    "websiteCount": 1672,
+    "careersCount": 503,
+    "careersSharePct": 30.1,
     "cohorts": {
-      "under_2y": 5490,
-      "2_5y": 2887,
-      "5_10y": 3450,
-      "10_20y": 2937,
-      "20y_plus": 964
+      "under_2y": 5471,
+      "2_5y": 2898,
+      "5_10y": 3452,
+      "10_20y": 2943,
+      "20y_plus": 966
     }
   },
   {
@@ -22,17 +22,17 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "south-east",
     "regionLabel": "South East",
-    "count": 10923,
+    "count": 10924,
     "medianAgeYears": 7.7,
-    "websiteCount": 1533,
-    "careersCount": 433,
-    "careersSharePct": 28.2,
+    "websiteCount": 1543,
+    "careersCount": 434,
+    "careersSharePct": 28.1,
     "cohorts": {
-      "under_2y": 2367,
-      "2_5y": 1661,
-      "5_10y": 2708,
-      "10_20y": 2906,
-      "20y_plus": 1281
+      "under_2y": 2351,
+      "2_5y": 1675,
+      "5_10y": 2702,
+      "10_20y": 2913,
+      "20y_plus": 1283
     }
   },
   {
@@ -42,14 +42,14 @@
     "regionLabel": "East of England",
     "count": 5890,
     "medianAgeYears": 7.5,
-    "websiteCount": 888,
-    "careersCount": 288,
-    "careersSharePct": 32.4,
+    "websiteCount": 894,
+    "careersCount": 289,
+    "careersSharePct": 32.3,
     "cohorts": {
-      "under_2y": 1259,
-      "2_5y": 950,
-      "5_10y": 1498,
-      "10_20y": 1552,
+      "under_2y": 1251,
+      "2_5y": 954,
+      "5_10y": 1501,
+      "10_20y": 1553,
       "20y_plus": 631
     }
   },
@@ -58,17 +58,17 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "north-west",
     "regionLabel": "North West",
-    "count": 5173,
+    "count": 5174,
     "medianAgeYears": 7.3,
-    "websiteCount": 946,
-    "careersCount": 295,
-    "careersSharePct": 31.2,
+    "websiteCount": 951,
+    "careersCount": 296,
+    "careersSharePct": 31.1,
     "cohorts": {
-      "under_2y": 1176,
-      "2_5y": 823,
+      "under_2y": 1172,
+      "2_5y": 825,
       "5_10y": 1295,
-      "10_20y": 1380,
-      "20y_plus": 499
+      "10_20y": 1382,
+      "20y_plus": 500
     }
   },
   {
@@ -76,16 +76,16 @@
     "sectorLabel": "Asset & wealth mgmt",
     "regionKey": "london",
     "regionLabel": "London",
-    "count": 4116,
-    "medianAgeYears": 3.5,
-    "websiteCount": 240,
+    "count": 4117,
+    "medianAgeYears": 3.6,
+    "websiteCount": 242,
     "careersCount": 92,
-    "careersSharePct": 38.3,
+    "careersSharePct": 38.0,
     "cohorts": {
-      "under_2y": 1541,
-      "2_5y": 959,
-      "5_10y": 1043,
-      "10_20y": 462,
+      "under_2y": 1529,
+      "2_5y": 968,
+      "5_10y": 1045,
+      "10_20y": 464,
       "20y_plus": 111
     }
   },
@@ -96,15 +96,15 @@
     "regionLabel": "South West",
     "count": 3630,
     "medianAgeYears": 8.5,
-    "websiteCount": 679,
+    "websiteCount": 680,
     "careersCount": 228,
-    "careersSharePct": 33.6,
+    "careersSharePct": 33.5,
     "cohorts": {
-      "under_2y": 616,
-      "2_5y": 529,
-      "5_10y": 924,
-      "10_20y": 1067,
-      "20y_plus": 494
+      "under_2y": 609,
+      "2_5y": 532,
+      "5_10y": 928,
+      "10_20y": 1065,
+      "20y_plus": 496
     }
   },
   {
@@ -112,17 +112,17 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "west-midlands",
     "regionLabel": "West Midlands",
-    "count": 3348,
+    "count": 3349,
     "medianAgeYears": 7.2,
-    "websiteCount": 542,
-    "careersCount": 154,
-    "careersSharePct": 28.4,
+    "websiteCount": 544,
+    "careersCount": 153,
+    "careersSharePct": 28.1,
     "cohorts": {
-      "under_2y": 786,
-      "2_5y": 551,
-      "5_10y": 789,
+      "under_2y": 781,
+      "2_5y": 554,
+      "5_10y": 791,
       "10_20y": 856,
-      "20y_plus": 366
+      "20y_plus": 367
     }
   },
   {
@@ -130,17 +130,17 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "yorkshire",
     "regionLabel": "Yorkshire",
-    "count": 3233,
-    "medianAgeYears": 7.6,
-    "websiteCount": 543,
-    "careersCount": 184,
-    "careersSharePct": 33.9,
+    "count": 3234,
+    "medianAgeYears": 7.7,
+    "websiteCount": 548,
+    "careersCount": 185,
+    "careersSharePct": 33.8,
     "cohorts": {
-      "under_2y": 607,
-      "2_5y": 509,
-      "5_10y": 894,
-      "10_20y": 898,
-      "20y_plus": 325
+      "under_2y": 604,
+      "2_5y": 511,
+      "5_10y": 893,
+      "10_20y": 900,
+      "20y_plus": 326
     }
   },
   {
@@ -148,16 +148,16 @@
     "sectorLabel": "Quant / trading / fintech",
     "regionKey": "london",
     "regionLabel": "London",
-    "count": 2869,
+    "count": 2870,
     "medianAgeYears": 3.3,
     "websiteCount": 386,
     "careersCount": 105,
     "careersSharePct": 27.2,
     "cohorts": {
-      "under_2y": 1131,
-      "2_5y": 570,
-      "5_10y": 619,
-      "10_20y": 410,
+      "under_2y": 1126,
+      "2_5y": 571,
+      "5_10y": 623,
+      "10_20y": 411,
       "20y_plus": 139
     }
   },
@@ -166,16 +166,16 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "east-midlands",
     "regionLabel": "East Midlands",
-    "count": 2333,
+    "count": 2334,
     "medianAgeYears": 8.0,
-    "websiteCount": 428,
-    "careersCount": 140,
-    "careersSharePct": 32.7,
+    "websiteCount": 430,
+    "careersCount": 139,
+    "careersSharePct": 32.3,
     "cohorts": {
-      "under_2y": 447,
-      "2_5y": 361,
-      "5_10y": 576,
-      "10_20y": 668,
+      "under_2y": 441,
+      "2_5y": 366,
+      "5_10y": 577,
+      "10_20y": 669,
       "20y_plus": 281
     }
   },
@@ -186,15 +186,15 @@
     "regionLabel": "Scotland",
     "count": 2292,
     "medianAgeYears": 7.2,
-    "websiteCount": 428,
+    "websiteCount": 429,
     "careersCount": 108,
     "careersSharePct": 25.2,
     "cohorts": {
-      "under_2y": 523,
-      "2_5y": 375,
-      "5_10y": 599,
+      "under_2y": 519,
+      "2_5y": 377,
+      "5_10y": 600,
       "10_20y": 536,
-      "20y_plus": 259
+      "20y_plus": 260
     }
   },
   {
@@ -208,10 +208,10 @@
     "careersCount": 56,
     "careersSharePct": 28.4,
     "cohorts": {
-      "under_2y": 611,
-      "2_5y": 319,
-      "5_10y": 492,
-      "10_20y": 321,
+      "under_2y": 606,
+      "2_5y": 324,
+      "5_10y": 489,
+      "10_20y": 324,
       "20y_plus": 134
     }
   },
@@ -220,16 +220,16 @@
     "sectorLabel": "Asset & wealth mgmt",
     "regionKey": "south-east",
     "regionLabel": "South East",
-    "count": 1848,
+    "count": 1850,
     "medianAgeYears": 4.8,
-    "websiteCount": 92,
+    "websiteCount": 94,
     "careersCount": 36,
-    "careersSharePct": 39.1,
+    "careersSharePct": 38.3,
     "cohorts": {
-      "under_2y": 558,
-      "2_5y": 402,
-      "5_10y": 543,
-      "10_20y": 272,
+      "under_2y": 551,
+      "2_5y": 405,
+      "5_10y": 547,
+      "10_20y": 274,
       "20y_plus": 73
     }
   },
@@ -238,16 +238,16 @@
     "sectorLabel": "M&A / advisory",
     "regionKey": "wales",
     "regionLabel": "Wales",
-    "count": 1646,
+    "count": 1647,
     "medianAgeYears": 7.3,
-    "websiteCount": 280,
+    "websiteCount": 283,
     "careersCount": 84,
-    "careersSharePct": 30.0,
+    "careersSharePct": 29.7,
     "cohorts": {
       "under_2y": 381,
       "2_5y": 247,
       "5_10y": 436,
-      "10_20y": 437,
+      "10_20y": 438,
       "20y_plus": 145
     }
   },
@@ -262,9 +262,9 @@
     "careersCount": 38,
     "careersSharePct": 42.2,
     "cohorts": {
-      "under_2y": 570,
+      "under_2y": 568,
       "2_5y": 318,
-      "5_10y": 458,
+      "5_10y": 460,
       "10_20y": 238,
       "20y_plus": 42
     }
@@ -276,13 +276,13 @@
     "regionLabel": "North East",
     "count": 1092,
     "medianAgeYears": 7.4,
-    "websiteCount": 215,
+    "websiteCount": 216,
     "careersCount": 68,
-    "careersSharePct": 31.6,
+    "careersSharePct": 31.5,
     "cohorts": {
-      "under_2y": 231,
-      "2_5y": 142,
-      "5_10y": 316,
+      "under_2y": 228,
+      "2_5y": 144,
+      "5_10y": 317,
       "10_20y": 294,
       "20y_plus": 109
     }
@@ -293,13 +293,13 @@
     "regionKey": "east-of-england",
     "regionLabel": "East of England",
     "count": 1060,
-    "medianAgeYears": 4.4,
+    "medianAgeYears": 4.5,
     "websiteCount": 42,
     "careersCount": 20,
     "careersSharePct": 47.6,
     "cohorts": {
-      "under_2y": 344,
-      "2_5y": 213,
+      "under_2y": 341,
+      "2_5y": 216,
       "5_10y": 275,
       "10_20y": 194,
       "20y_plus": 34
@@ -316,9 +316,9 @@
     "careersCount": 20,
     "careersSharePct": 21.1,
     "cohorts": {
-      "under_2y": 284,
-      "2_5y": 176,
-      "5_10y": 276,
+      "under_2y": 283,
+      "2_5y": 175,
+      "5_10y": 278,
       "10_20y": 168,
       "20y_plus": 58
     }
@@ -330,14 +330,14 @@
     "regionLabel": "North West",
     "count": 819,
     "medianAgeYears": 4.2,
-    "websiteCount": 30,
+    "websiteCount": 31,
     "careersCount": 11,
-    "careersSharePct": 36.7,
+    "careersSharePct": 35.5,
     "cohorts": {
-      "under_2y": 260,
-      "2_5y": 196,
-      "5_10y": 215,
-      "10_20y": 120,
+      "under_2y": 256,
+      "2_5y": 198,
+      "5_10y": 216,
+      "10_20y": 121,
       "20y_plus": 28
     }
   },
@@ -348,12 +348,12 @@
     "regionLabel": "West Midlands",
     "count": 689,
     "medianAgeYears": 4.7,
-    "websiteCount": 17,
+    "websiteCount": 18,
     "careersCount": 4,
-    "careersSharePct": 23.5,
+    "careersSharePct": 22.2,
     "cohorts": {
-      "under_2y": 221,
-      "2_5y": 133,
+      "under_2y": 219,
+      "2_5y": 135,
       "5_10y": 216,
       "10_20y": 100,
       "20y_plus": 19
@@ -366,15 +366,15 @@
     "regionLabel": "Northern Ireland",
     "count": 642,
     "medianAgeYears": 7.9,
-    "websiteCount": 120,
+    "websiteCount": 121,
     "careersCount": 27,
-    "careersSharePct": 22.5,
+    "careersSharePct": 22.3,
     "cohorts": {
-      "under_2y": 156,
-      "2_5y": 87,
+      "under_2y": 155,
+      "2_5y": 88,
       "5_10y": 142,
-      "10_20y": 187,
-      "20y_plus": 70
+      "10_20y": 186,
+      "20y_plus": 71
     }
   },
   {
@@ -383,7 +383,7 @@
     "regionKey": "north-west",
     "regionLabel": "North West",
     "count": 616,
-    "medianAgeYears": 4.1,
+    "medianAgeYears": 4.2,
     "websiteCount": 77,
     "careersCount": 19,
     "careersSharePct": 24.7,
@@ -400,7 +400,7 @@
     "sectorLabel": "PE / VC",
     "regionKey": "south-east",
     "regionLabel": "South East",
-    "count": 564,
+    "count": 565,
     "medianAgeYears": 5.8,
     "websiteCount": 17,
     "careersCount": 3,
@@ -409,7 +409,7 @@
       "under_2y": 147,
       "2_5y": 102,
       "5_10y": 197,
-      "10_20y": 96,
+      "10_20y": 97,
       "20y_plus": 22
     }
   },
@@ -426,8 +426,8 @@
     "cohorts": {
       "under_2y": 121,
       "2_5y": 112,
-      "5_10y": 177,
-      "10_20y": 69,
+      "5_10y": 176,
+      "10_20y": 70,
       "20y_plus": 27
     }
   },
@@ -438,9 +438,9 @@
     "regionLabel": "Yorkshire",
     "count": 500,
     "medianAgeYears": 4.8,
-    "websiteCount": 10,
+    "websiteCount": 11,
     "careersCount": 3,
-    "careersSharePct": 30.0,
+    "careersSharePct": 27.3,
     "cohorts": {
       "under_2y": 140,
       "2_5y": 113,
@@ -460,9 +460,9 @@
     "careersCount": 17,
     "careersSharePct": 28.3,
     "cohorts": {
-      "under_2y": 212,
+      "under_2y": 211,
       "2_5y": 91,
-      "5_10y": 110,
+      "5_10y": 111,
       "10_20y": 49,
       "20y_plus": 26
     }
@@ -474,12 +474,12 @@
     "regionLabel": "Scotland",
     "count": 462,
     "medianAgeYears": 5.4,
-    "websiteCount": 16,
+    "websiteCount": 17,
     "careersCount": 6,
-    "careersSharePct": 37.5,
+    "careersSharePct": 35.3,
     "cohorts": {
-      "under_2y": 124,
-      "2_5y": 92,
+      "under_2y": 123,
+      "2_5y": 93,
       "5_10y": 147,
       "10_20y": 78,
       "20y_plus": 21
@@ -516,9 +516,9 @@
     "cohorts": {
       "under_2y": 116,
       "2_5y": 69,
-      "5_10y": 115,
+      "5_10y": 114,
       "10_20y": 88,
-      "20y_plus": 45
+      "20y_plus": 46
     }
   },
   {
@@ -565,8 +565,8 @@
     "count": 305,
     "medianAgeYears": 5.3,
     "websiteCount": 31,
-    "careersCount": 10,
-    "careersSharePct": 32.3,
+    "careersCount": 9,
+    "careersSharePct": 29.0,
     "cohorts": {
       "under_2y": 100,
       "2_5y": 48,
@@ -586,8 +586,8 @@
     "careersCount": 1,
     "careersSharePct": 16.7,
     "cohorts": {
-      "under_2y": 136,
-      "2_5y": 50,
+      "under_2y": 135,
+      "2_5y": 51,
       "5_10y": 82,
       "10_20y": 28,
       "20y_plus": 3
@@ -640,8 +640,8 @@
     "careersCount": 4,
     "careersSharePct": 50.0,
     "cohorts": {
-      "under_2y": 51,
-      "2_5y": 75,
+      "under_2y": 50,
+      "2_5y": 76,
       "5_10y": 60,
       "10_20y": 30,
       "20y_plus": 6
@@ -654,13 +654,13 @@
     "regionLabel": "North West",
     "count": 204,
     "medianAgeYears": 4.3,
-    "websiteCount": 7,
+    "websiteCount": 8,
     "careersCount": 2,
-    "careersSharePct": 28.6,
+    "careersSharePct": 25.0,
     "cohorts": {
       "under_2y": 67,
-      "2_5y": 44,
-      "5_10y": 62,
+      "2_5y": 43,
+      "5_10y": 63,
       "10_20y": 23,
       "20y_plus": 8
     }
@@ -676,8 +676,8 @@
     "careersCount": 4,
     "careersSharePct": 80.0,
     "cohorts": {
-      "under_2y": 49,
-      "2_5y": 37,
+      "under_2y": 46,
+      "2_5y": 40,
       "5_10y": 44,
       "10_20y": 26,
       "20y_plus": 6
@@ -726,7 +726,7 @@
     "regionLabel": "Scotland",
     "count": 120,
     "medianAgeYears": 5.8,
-    "websiteCount": 2,
+    "websiteCount": 3,
     "careersCount": 0,
     "careersSharePct": 0.0,
     "cohorts": {
@@ -784,8 +784,8 @@
     "careersCount": 2,
     "careersSharePct": 22.2,
     "cohorts": {
-      "under_2y": 27,
-      "2_5y": 25,
+      "under_2y": 26,
+      "2_5y": 26,
       "5_10y": 14,
       "10_20y": 20,
       "20y_plus": 6
@@ -851,7 +851,7 @@
     "regionKey": "north-east",
     "regionLabel": "North East",
     "count": 33,
-    "medianAgeYears": 7.1,
+    "medianAgeYears": 7.2,
     "websiteCount": 0,
     "careersCount": 0,
     "careersSharePct": null,
