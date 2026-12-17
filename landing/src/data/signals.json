@@ -1,24 +1,268 @@
 {
   "windowDays": 90,
   "maxScore": 6,
-  "watchedCount": 2828,
-  "changedCount": 321,
+  "watchedCount": 2835,
+  "changedCount": 303,
   "publishableCount": 60,
-  "withheldCount": 261,
+  "withheldCount": 243,
   "regionMix": {
-    "London": 14,
-    "North West": 9,
-    "South East": 8,
-    "Yorkshire": 7,
-    "East of England": 6,
-    "South West": 5,
-    "West Midlands": 3,
-    "East Midlands": 3,
-    "Wales": 2,
-    "North East": 2,
-    "Northern Ireland": 1
+    "London": 19,
+    "South East": 11,
+    "North West": 7,
+    "East of England": 7,
+    "West Midlands": 4,
+    "Yorkshire": 3,
+    "Wales": 3,
+    "South West": 3,
+    "Northern Ireland": 2,
+    "East Midlands": 1
   },
   "changes": [
+    {
+      "companyNumber": "09543044",
+      "name": "Van Der Meulen Associates",
+      "city": "Doncaster",
+      "region": "Yorkshire",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.vdmassociates.co.uk/team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "NI743781",
+      "name": "Valens Management",
+      "city": "Lisburn",
+      "region": "Northern Ireland",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://valensmanagement.com/#team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "15550452",
+      "name": "T&D Security",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.tdsecurity.co.uk",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "14394683",
+      "name": "Silver Star Global",
+      "city": "Esher",
+      "region": "South East",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.silverstar.com/careers/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17365612",
+      "name": "QFX Global Market",
+      "city": "Ruislip,",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory",
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://qfxmarket.co.uk/#contact",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "13704635",
+      "name": "Positive Theta",
+      "city": "Southampton",
+      "region": "South East",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.positivetheta.com/join/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17535046",
+      "name": "Oakwood Labs",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://oakwoodlabs.com/company/leadership/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17389559",
+      "name": "Kalon Capital",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.kaloncapital.com/contact/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17345047",
+      "name": "Holmes Invest",
+      "city": "Lichfield",
+      "region": "West Midlands",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.titanwh.com/en-GB/individual-investor/about/wealth-planning-team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17415017",
+      "name": "Frost FX",
+      "city": "Stoke-On-Trent",
+      "region": "West Midlands",
+      "sectors": [
+        "M&A / advisory",
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://frostfilms.ee/#team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "15177641",
+      "name": "Factor Financial Planning",
+      "city": "Liverpool",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.factorfp.co.uk/team-members",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "13446402",
+      "name": "Equity Ocean",
+      "city": "Horsham",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory",
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://equityocean.com/#our-team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17168108",
+      "name": "Dynamic Skills",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.dynamicskills.co.uk/recruitment",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "13433492",
+      "name": "Castle Capital Holdings",
+      "city": "Cardiff",
+      "region": "Wales",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.castlecapital.com",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "13859849",
+      "name": "Boon Brokers",
+      "city": "Halesworth",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://boonbrokers.co.uk/meet-the-boon-brokers-team/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "13722908",
+      "name": "Beacon Asset Management",
+      "city": "Cheadle",
+      "region": "North West",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.beaconassetmanagement.com/our-team",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "12514904",
+      "name": "Zenithar",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory",
+        "Asset & wealth mgmt",
+        "PE / VC"
+      ],
+      "score": 5,
+      "careersUrl": "https://www.zenithar.com/the-leadership",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "15538459",
+      "name": "Safeguard Investment Group",
+      "city": "Coalville",
+      "region": "East Midlands",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 5,
+      "careersUrl": "https://safeguardinvestment.com/our-team/",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "14154940",
+      "name": "Nationwide Vision",
+      "city": "Wirral",
+      "region": "North West",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 5,
+      "careersUrl": "https://www.nationwidevision.com/careers",
+      "observedAt": "2026-12-17"
+    },
+    {
+      "companyNumber": "17145277",
+      "name": "Jory Capital",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "Quant / trading / fintech"
+      ],
+      "score": 5,
+      "careersUrl": "https://www.jorycapital.com/team/",
+      "observedAt": "2026-12-17"
+    },
     {
       "companyNumber": "11243955",
       "name": "Women'S Wealth",
@@ -501,247 +745,6 @@
       ],
       "score": 5,
       "careersUrl": "https://nmandp.co.uk/?page_id=143",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "05563516",
-      "name": "New Oak Wealth Management",
-      "city": "Otley",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://newoakwealth.co.uk/about-us/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "04517317",
-      "name": "Milestone FP",
-      "city": "Chesterfield",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.milestonefp.co.uk/category/job-vacancy/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "04318811",
-      "name": "Media Lease",
-      "city": "Kettering",
-      "region": "East Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.medialease.com/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "05190659",
-      "name": "Macintosh James And Partners",
-      "city": "Huddersfield",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.mjpwm.com/vacancies/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "10649071",
-      "name": "Leslie James Mortgages",
-      "city": "Stockport",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.lesliejamesmortgages.co.uk/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "13606106",
-      "name": "Leazes Quadrus Financial Planning",
-      "city": "Gateshead",
-      "region": "North East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://leazesquadrus.co.uk/about-us/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "12611953",
-      "name": "Landfair Capital",
-      "city": "Altrincham",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory",
-        "Asset & wealth mgmt"
-      ],
-      "score": 5,
-      "careersUrl": "https://landfair.com/team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "04414865",
-      "name": "Kingsland Wealth Management",
-      "city": "Sunderland",
-      "region": "North East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.fairstonegroup.co.uk/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "04206490",
-      "name": "Investment For Life",
-      "city": "Newark",
-      "region": "East Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.investmentforlife.co.uk#meet-the-team",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "07006728",
-      "name": "Harmony Wealth Management",
-      "city": "Chesterfield",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.harmonywm.co.uk/our_team",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "16747070",
-      "name": "HB Wealth Group",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 5,
-      "careersUrl": "https://hbwealth.com/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "05849287",
-      "name": "Grosvenor Place",
-      "city": "Chester",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://gpchester.com/our_team",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "06892778",
-      "name": "Goodmans Financial Planning",
-      "city": "Plymouth",
-      "region": "South West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.goodmansfp.com/careers",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "07076638",
-      "name": "Glastonbury Tor Finance",
-      "city": "Glastonbury",
-      "region": "South West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.torestates.co.uk/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "06315485",
-      "name": "Genistar",
-      "city": "Caterham",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://genistar.co.uk/business-opportunities/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "05111524",
-      "name": "Fogartys Insurance Services",
-      "city": "Lancashire",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.fogartysinsurance.co.uk/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "05899635",
-      "name": "Fletcher Associates Financial Services",
-      "city": "Ripon",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://fletcherfs.com/team-members/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "09530047",
-      "name": "First Leaf",
-      "city": "Newark",
-      "region": "East Midlands",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.firstleaf.com/pages/our-team",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "04262500",
-      "name": "Financial Design (Independent Financial Advisors)",
-      "city": "Coventry",
-      "region": "West Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://www.financial-design.co.uk/meet-the-team/",
-      "observedAt": "2026-12-10"
-    },
-    {
-      "companyNumber": "10007568",
-      "name": "Fidenti Mortgages & Protection",
-      "city": "Sandbach",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 5,
-      "careersUrl": "https://fidenti.co.uk/team/nick-dsilva/",
       "observedAt": "2026-12-10"
     }
   ]
