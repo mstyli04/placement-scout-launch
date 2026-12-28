@@ -1,743 +1,744 @@
 {
   "windowDays": 90,
   "maxScore": 6,
-  "watchedCount": 2814,
+  "watchedCount": 2806,
   "changedCount": 317,
   "publishableCount": 60,
   "withheldCount": 257,
   "regionMix": {
-    "London": 17,
-    "South East": 14,
-    "West Midlands": 7,
-    "East of England": 5,
-    "East Midlands": 4,
-    "North West": 3,
-    "Yorkshire": 3,
+    "London": 14,
+    "East of England": 9,
+    "South East": 9,
+    "North West": 9,
+    "East Midlands": 6,
+    "Yorkshire": 4,
+    "Scotland": 3,
+    "West Midlands": 2,
     "South West": 2,
-    "North East": 2,
-    "Wales": 2,
     "Northern Ireland": 1
   },
   "changes": [
     {
-      "companyNumber": "08431437",
-      "name": "Kind Wealth",
-      "city": "Worcester",
-      "region": "West Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.kindwealth.com/about/#team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07630887",
-      "name": "Key Life Financial Services",
-      "city": "Stanmore",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.keylifefs.com/team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08020388",
-      "name": "Kendall Wadley Wealth",
-      "city": "Malvern",
-      "region": "West Midlands",
-      "sectors": [
-        "Asset & wealth mgmt"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.wealth-group.co.uk/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08014724",
-      "name": "J P Jenkins",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.jpjenkins.com/meet-the-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07534942",
-      "name": "Integrity Wealth Management",
-      "city": "Eastcote",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://mortgageadvicebureau.com/about-us/recruitment/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08601509",
-      "name": "Imperial Wealth Advisory",
-      "city": "Leicester",
+      "companyNumber": "10877970",
+      "name": "Derwent Financial Planning",
+      "city": "Derby",
       "region": "East Midlands",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://imperialwealthadvisory.co.uk/about/meet-the-team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.derwentfinancialplanning.co.uk/team/darren-wheatcroft/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "09101952",
-      "name": "Idcm",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.idcm.eu#teams",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08168055",
-      "name": "Hybrid Advice Central",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.hybridadvice.com#/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08135219",
-      "name": "Hoxton Wealth",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.hoxtonwealth.co.uk/uk/company/careers",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08008671",
-      "name": "Holcombe Wealth Management",
-      "city": "Bury",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.holcombefinancialservices.co.uk/meet-the-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08385302",
-      "name": "Henri James Wealth",
-      "city": "Gloucester",
-      "region": "South West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "http://www.henrijameswealth.com/recruitment/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07578952",
-      "name": "Hawker & Palmer Wealth Management",
-      "city": "Bristol",
-      "region": "South West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.hawkerandpalmer.com/about-us/team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08261505",
-      "name": "Harlands Wealth Management",
-      "city": "Stanley",
-      "region": "North East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.hwmfinancial.co.uk/about/meet-the-team/listing",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07605029",
-      "name": "Grow Funding",
-      "city": "Dartford",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.growfunding.co.uk/recruitment-and-training-industry-finance",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07785498",
-      "name": "Green Giraffe UK",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://green-giraffe.com/careers/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07696312",
-      "name": "Goldberg Steele Financial Services",
-      "city": "Bushey",
+      "companyNumber": "11879949",
+      "name": "Daniel Geach",
+      "city": "Newmarket",
       "region": "East of England",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://www.goldbergsteele.com",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.dmgfinancial.co.uk/about-us/our-team",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08140900",
-      "name": "Global Wealth Management",
-      "city": "Newcastle Upon Tyne",
-      "region": "North East",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.chrisbuckland.co.uk/about/meet-the-team/listing",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08220047",
-      "name": "Ginkgo Financial",
-      "city": "London,",
-      "region": "London",
+      "companyNumber": "09582938",
+      "name": "Create Finance",
+      "city": "Derby",
+      "region": "East Midlands",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://ginkgofinancial.com/team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.createfinance.co.uk/meet-the-team/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "09380994",
-      "name": "Giliker Flynn Independent Wealth",
-      "city": "Newcastle",
-      "region": "West Midlands",
+      "companyNumber": "08953048",
+      "name": "Crawford Financial Consulting",
+      "city": "Downham Market",
+      "region": "East of England",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://www.gilikerflynn.co.uk/team",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://crawfordconsulting.co.uk/meet-the-team/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08103976",
-      "name": "Financial Planning Business",
-      "city": "Cardiff",
-      "region": "Wales",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://fpbmoney.com/our_team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08525768",
-      "name": "Fasttrack Mortgages",
-      "city": "Bradford",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://fasttrackmortgages.co.uk/joint-applicants-mortgages-form/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08958626",
-      "name": "FFP Solutions",
-      "city": "St Asaph",
-      "region": "Wales",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.ffp-solutions.co.uk/our-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08230406",
-      "name": "Eight Four Two",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.eightfourtwo.com/people/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08944886",
-      "name": "Easy Advice",
-      "city": "Newbury",
+      "companyNumber": "11580862",
+      "name": "Consolidare Wealth Management",
+      "city": "Folkestone",
       "region": "South East",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://fundinghut.co.uk/jobs-at-funding-hut/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.consolidarewealth.co.uk/team-members/ben-taylor/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08465531",
-      "name": "Dragonfly Financial Services",
-      "city": "Doncaster",
-      "region": "Yorkshire",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.dragonflyfs.co.uk/about-us/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08524954",
-      "name": "Depledge Strategic Wealth Management",
-      "city": "Manchester",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.depledgeswm.com/our-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08561817",
-      "name": "Denmark Square",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "http://moneyandco.com/login",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08107472",
-      "name": "Delaunay Wealth Management",
-      "city": "Worthing",
+      "companyNumber": "11114990",
+      "name": "Commercial Finance South East",
+      "city": "Brighton",
       "region": "South East",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://delaunaywealth.com/meet-the-team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://asc.co.uk/join-us/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08470047",
-      "name": "Culverhouse Financial Planning",
-      "city": "Orpington",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.culverhouse-accountants.co.uk/meet-the-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "NI609393",
-      "name": "Cordovan Capital Management",
-      "city": "Belfast",
-      "region": "Northern Ireland",
-      "sectors": [
-        "Asset & wealth mgmt"
-      ],
-      "score": 6,
-      "careersUrl": "https://cordovancapital.com/core-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08163434",
-      "name": "Complete FS",
-      "city": "Southampton",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://complete-fs.co.uk/meet-the-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07941711",
-      "name": "Collective Financial Planning",
+      "companyNumber": "11074932",
+      "name": "Commercial Finance Network Corporation",
       "city": "Lichfield",
       "region": "West Midlands",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://www.colfinancial.co.uk/your-team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.uk-commercialfinance.co.uk/mortgage-broker-jobs/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "07811648",
-      "name": "Clearview Corporate Advisory",
-      "city": "Wigan",
-      "region": "North West",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.clearviewcorporate.co.uk/our-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07514108",
-      "name": "Clear Vision Financial Planning",
-      "city": "Bedford",
-      "region": "East of England",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://clearvisionfp.co.uk/meet-the-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09294557",
-      "name": "Clear Capital Markets",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 6,
-      "careersUrl": "http://www.clearcapitalmarkets.co.uk/meet-the-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08094437",
-      "name": "Clarence Place Wealth Management",
-      "city": "Gravesend",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.clarenceplace.co.uk/about/meet-the-team/listing",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09188423",
-      "name": "Citygate Financial Planning",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://citygatefp.co.uk/meet-the-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08337754",
-      "name": "Centric Mortgage Finance",
-      "city": "Sevenoaks",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.centricmf.co.uk/careers.html",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "10122093",
-      "name": "Carlsquare",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://carlsquare.com/career/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09507497",
-      "name": "Camdor Global Advisors",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.camdorglobaladvisors.com/about-us/#meetTeam",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08087381",
-      "name": "CMS Wealth",
-      "city": "Aynho",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://cmswealth.co.uk/team-members/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09036391",
-      "name": "CHC Wealth Management",
-      "city": "Fareham",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.chcwealth.co.uk/about-us/management-team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08266271",
-      "name": "CGR Wealth Management",
-      "city": "Harrogate",
-      "region": "Yorkshire",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.seventyfinancialplanning.com/team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08984405",
-      "name": "C. Alexander Financial Planning",
-      "city": "Nottingham",
-      "region": "East Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://calexander.co.uk/our-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07938560",
-      "name": "Bray Wealth Management",
-      "city": "Chobham",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.braywealth.com/team-members/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08508847",
-      "name": "Bluefriars Brokers",
-      "city": "Buntingford",
-      "region": "East of England",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.bluefriars.co.uk/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07927253",
-      "name": "Bluebox Corporate Finance",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.blueboxcfg.com/about-us/bluebox-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09173982",
-      "name": "Blackwood Capital Group",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.blackwoodcapital.com/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08707394",
-      "name": "Beaumont Financial Planners",
-      "city": "Oswestry",
-      "region": "West Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.beaumontwealth.co.uk/meet-the-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "08286166",
-      "name": "Beals Mortgage And Financial Services",
-      "city": "Fareham",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://bealsfs.co.uk/contact/#section-260-28",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07915410",
-      "name": "Barwells Independent Financial Management",
-      "city": "Lewes",
-      "region": "South East",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.barwells-wealth.co.uk/our-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07594318",
-      "name": "Assured Funding",
-      "city": "Colchester",
-      "region": "East of England",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.assuredfunding.co.uk/join-us/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07766902",
-      "name": "Ascension Ventures",
-      "city": "London",
-      "region": "London",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "http://www.ascension.vc/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "09281759",
-      "name": "Ark Investment Management",
+      "companyNumber": "10964711",
+      "name": "Cohen Brothers",
       "city": "London",
       "region": "London",
       "sectors": [
         "Asset & wealth mgmt"
       ],
       "score": 6,
-      "careersUrl": "https://www.arkim.co.uk/our-team",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.cohenbrothers.eu/organisation",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "14394887",
-      "name": "Apex Partners Group",
-      "city": "Rayleigh",
-      "region": "East of England",
-      "sectors": [
-        "Quant / trading / fintech"
-      ],
-      "score": 6,
-      "careersUrl": "https://www.apexpartners.co.uk/team",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "07921408",
-      "name": "Anstee & Co",
-      "city": "Warwick",
+      "companyNumber": "12103600",
+      "name": "Coastal Financial Planning",
+      "city": "Stafford",
       "region": "West Midlands",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://www.ansteeco.co.uk/resources/careers/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.coastalfp.co.uk/our-team",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "07547809",
-      "name": "Andy Wilson Financial Services",
-      "city": "Lincoln",
-      "region": "East Midlands",
-      "sectors": [
-        "M&A / advisory"
-      ],
-      "score": 6,
-      "careersUrl": "https://andywilsonfs.co.uk/about-us/meet-the-team/",
-      "observedAt": "2026-12-21"
-    },
-    {
-      "companyNumber": "13734900",
-      "name": "Analyst Alpha Generation",
+      "companyNumber": "10238041",
+      "name": "Co-Investment Partners",
       "city": "London",
       "region": "London",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://theanalyst.co.uk/careers/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://yana.partners/our-team/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08444769",
-      "name": "A.M.S. (Access Mortgage Solutions)",
-      "city": "Birmingham",
-      "region": "West Midlands",
+      "companyNumber": "10409752",
+      "name": "Clifton Private Finance",
+      "city": "Bristol",
+      "region": "South West",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://www.amsmortgages.co.uk/about/meet-the-team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.cliftonpf.co.uk/meet-the-team/",
+      "observedAt": "2026-12-28"
     },
     {
-      "companyNumber": "08454259",
-      "name": "3R Financial Services",
-      "city": "Lincoln",
+      "companyNumber": "09549792",
+      "name": "Clear Treasury (UK Trading)",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.cleartreasury.co.uk/careers",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10310076",
+      "name": "Clarity Wealth",
+      "city": "Leeds",
+      "region": "Yorkshire",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://claritywealth.co.uk/about-us/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09887636",
+      "name": "Christina Clegg Financial Planning Services",
+      "city": "Nelson",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://ccfps.co.uk/about-independent-financial-advice/meet-the-team-christina-clegg-financial-planning-services/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "13104304",
+      "name": "Choice Financial Solutions",
+      "city": "Southampton",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://choicefinancialsolutions.com/about-us/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09371580",
+      "name": "Cherry Godfrey Insurance Services",
+      "city": "Newport",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.cherrygodfrey.com/About/Meet-The-Team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10320904",
+      "name": "Chatsbrook Finance",
+      "city": "Ketteringham",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.chatsbrook.co.uk/about-us",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09338222",
+      "name": "Chance Capital",
+      "city": "Haywards Heath",
+      "region": "South East",
+      "sectors": [
+        "PE / VC"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.chancecapital.co.uk/strategic-partners",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "08891395",
+      "name": "Century Business Finance",
+      "city": "Northampton",
       "region": "East Midlands",
       "sectors": [
         "M&A / advisory"
       ],
       "score": 6,
-      "careersUrl": "https://3rfinancialservices.com/meet-the-team/",
-      "observedAt": "2026-12-21"
+      "careersUrl": "https://www.centurybusinessfinance.co.uk/about/careers",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10302081",
+      "name": "Castlegate Capital",
+      "city": "Nottingham",
+      "region": "East Midlands",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.onefourninegroup.co.uk/financial-planning/about/our-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11345794",
+      "name": "Capitex Group",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://capitexgroup.com/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10477577",
+      "name": "Cameron James",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.cjfinance.co.uk/team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09554788",
+      "name": "CW Executive Finance",
+      "city": "Northampton",
+      "region": "East Midlands",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.wadewp.co.uk/us",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09935963",
+      "name": "CPN Financial Services",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.amicuswealthmanagement.co.uk/about-us/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11200232",
+      "name": "CFP Group Residential",
+      "city": "Ilkley",
+      "region": "Yorkshire",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://cfpgroup.co.uk/the-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11645963",
+      "name": "C & C Employee Benefits",
+      "city": "Stockport",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://cc-eb.com/meet-your-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "12696776",
+      "name": "Bytetree Asset Management",
+      "city": "East Bergholt",
+      "region": "",
+      "sectors": [
+        "M&A / advisory",
+        "Asset & wealth mgmt"
+      ],
+      "score": 6,
+      "careersUrl": "https://bytetree.com/token-takeaway/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "SC456760",
+      "name": "Bridge Investments Partners",
+      "city": "Edinburgh",
+      "region": "Scotland",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://transformfp.com/meet-the-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09351340",
+      "name": "Bramley Financial Planning",
+      "city": "Cranleigh",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://bramleyfinancialplanning.co.uk/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10505176",
+      "name": "Bournebridge Financial Services",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://bournebridgefs.com/meet-the-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09481331",
+      "name": "Bosham Capital Advisors",
+      "city": "Colchester",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.boshamcapitaladvisors.com",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "SC535531",
+      "name": "Bluesky Independent Wealth Managers",
+      "city": "Edinburgh",
+      "region": "Scotland",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://wealthatbluesky.com/about-us/our-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11936113",
+      "name": "Bluesky Financial Planners",
+      "city": "Reading",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://blueskyifas.co.uk/our-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "08995103",
+      "name": "Blithe House Financial Management",
+      "city": "Old Mill Place,",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.blithehouse.co.uk/meet-the-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09071142",
+      "name": "Blackstone Financial Management",
+      "city": "Cheadle",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://blackstonefm.com/our-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10890457",
+      "name": "Blackbear Financial Group",
+      "city": "Ellesmere Port",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.blackbearfg.co.uk/who-we-are/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10975976",
+      "name": "Belvedere Wealth Management",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.belvederewm.com/meet-the-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "12355799",
+      "name": "Beech Tree Financial Advice",
+      "city": "Stockport",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://beechtreefinancial.co.uk/our_team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09506105",
+      "name": "Bastion Financial Planning",
+      "city": "Colchester",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.bastionfinancialplanning.co.uk/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "NI627176",
+      "name": "Ballymena Investment Centre",
+      "city": "Ballymena",
+      "region": "Northern Ireland",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.ballymenainvestmentcentre.com/our_team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10277422",
+      "name": "Balanced Financial Services",
+      "city": "Norwich",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.balancedfinancialservices.co.uk/meetthebfsteam",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10263681",
+      "name": "Audley Financial Services",
+      "city": "Surrey",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.audleyretirement.co.uk/audley-stories/story/its-summer-fairs-season",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11945863",
+      "name": "Asset Harbour Mortgages & Protection",
+      "city": "Farnham",
+      "region": "South East",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://assetharbour.com/team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "12400546",
+      "name": "Aspirational Financial Planning",
+      "city": "High Wycombe",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://aspirationalfp.co.uk/team-members/about-us/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "12402895",
+      "name": "Artless Wealth",
+      "city": "Colchester",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory",
+        "Asset & wealth mgmt"
+      ],
+      "score": 6,
+      "careersUrl": "https://artlesswealth.com/about-us/meet-the-team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "12003657",
+      "name": "Articus Finance",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.articusfinance.com/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10865439",
+      "name": "Apr Money",
+      "city": "Derby",
+      "region": "East Midlands",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.aprmoney.co.uk/about-us/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11914084",
+      "name": "Approved Property Finance",
+      "city": "Newport Pagnell",
+      "region": "East of England",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.approvedbusinessfinance.co.uk/meet-the-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09976926",
+      "name": "Apollo Private Wealth",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://apolloprivatewealth.co.uk/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11503291",
+      "name": "Annetts & Orchard",
+      "city": "Salisbury",
+      "region": "South West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.annettsandorchard.co.uk/team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10462150",
+      "name": "Allonby + Partners",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.allonbyandpartners.co.uk/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09997053",
+      "name": "Allia C&C",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://alliacc.com/our-teams/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09497430",
+      "name": "Allenby & Todd",
+      "city": "Cleethorpes",
+      "region": "Yorkshire",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://financialadvisersgrimsby.co.uk/team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10647949",
+      "name": "Alexander House Financial Planning",
+      "city": "Altrincham",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.alexanderhousefp.co.uk/about-us/our-team",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11475601",
+      "name": "Alexander Beard International Benefits",
+      "city": "Ellesmere Port",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.abg.net/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "11770361",
+      "name": "Ahad Technologies",
+      "city": "Sheffield",
+      "region": "Yorkshire",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.remitchoice.com",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10671764",
+      "name": "Advanced Markets",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://advancedmarkets.com/team/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "10409699",
+      "name": "Adelpha Capital",
+      "city": "London",
+      "region": "London",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.adelphacapital.com/careers",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "09660317",
+      "name": "Acquired",
+      "city": "Cheshire",
+      "region": "North West",
+      "sectors": [
+        "M&A / advisory"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.acquired.com/careers/",
+      "observedAt": "2026-12-28"
+    },
+    {
+      "companyNumber": "SC481466",
+      "name": "Ab Vision Financial",
+      "city": "Ayr",
+      "region": "Scotland",
+      "sectors": [
+        "Asset & wealth mgmt"
+      ],
+      "score": 6,
+      "careersUrl": "https://www.abvision.co.uk/meet-the-team/",
+      "observedAt": "2026-12-28"
     }
   ]
 }
