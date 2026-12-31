@@ -1,17 +1,17 @@
 {
-  "totalFirms": 76701,
+  "totalFirms": 76719,
   "sectorMix": [
     {
       "sectorLabel": "M&A / advisory",
-      "count": 56015
+      "count": 56030
     },
     {
       "sectorLabel": "Asset & wealth mgmt",
-      "count": 11072
+      "count": 11074
     },
     {
       "sectorLabel": "Quant / trading / fintech",
-      "count": 8719
+      "count": 8721
     },
     {
       "sectorLabel": "PE / VC",
@@ -20,14 +20,14 @@
   ],
   "medianAgeYears": 6.1,
   "cohorts": {
-    "under_2y": 20348,
-    "2_5y": 13438,
-    "5_10y": 19387,
-    "10_20y": 17109,
-    "20y_plus": 6419
+    "under_2y": 20322,
+    "2_5y": 13445,
+    "5_10y": 19390,
+    "10_20y": 17140,
+    "20y_plus": 6422
   },
-  "websiteCount": 9778,
-  "careersCount": 2924,
-  "careersSharePct": 29.9,
-  "signalCount": 4650
+  "websiteCount": 9789,
+  "careersCount": 2919,
+  "careersSharePct": 29.8,
+  "signalCount": 4873
 }
